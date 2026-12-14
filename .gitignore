@@ -1,0 +1,14 @@
+# Reportes reales de GPO, auditorías y logs de Windows
+*.html
+*.xml
+*.evtx
+*.log
+
+# Listas de usuarios reales (solo se versiona la plantilla de ejemplo)
+*.csv
+!samples/users.example.csv
+
+# Archivos del sistema y editor
+Thumbs.db
+.DS_Store
+.vscode/
